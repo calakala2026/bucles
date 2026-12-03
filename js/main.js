@@ -7,6 +7,7 @@ for (let i = 1; i <= 100; i++) {
 }
 console.log("la suma de enteros " + suma)
 */
+/*
 function sumarDeUnoACien() {
 
 
@@ -88,3 +89,35 @@ function tablaMultiplicar(numero) {
 //ejercicio 3 para tabla de mas de 10 con truco,
 //porque si le pongo la condicion i<=numero y le paso el valor 11
 //  me da la tabla hasta 11x11 y no interesa, trucazo pasar un segundo parametro
+*/
+// ejercicio 4
+/*
+function cuentaAtras() {
+  
+  for (let i = 10; i >= 1; i--) {
+    console.log(i);
+  };
+};
+cuentaAtras();
+*/
+//ejercicio 4 con array
+/*
+function cuentaRegresiva() {
+  let resultado = []; //dentro de la funcion pero fuera del bucle declaro array vacio
+  for (let i = 10; i >= 1; i--) {
+    resultado.push(i); // se añade i en cada vuelta al array
+  }
+  return resultado; // devuelve el array al terminar
+}
+console.log(cuentaRegresiva());
+*/
+//ejercicio 5
+
+function factorialNumero(num) {
+  let resultado = 1;
+  for (let i = num; i >= 1; i--) { //recorremos desde num hacia atras hasta 1
+    resultado = resultado * i; //acumulo la multiplicacion
+  }
+  return resultado; //devuelve total
+};
+console.log(factorialNumero(5));
