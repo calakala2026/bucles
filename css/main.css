@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+.tarjeta {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 350px;
+}
+
+input,
+button {
+    padding: 8px;
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#resultadoTabla {
+    margin-top: 15px;
+    padding-left: 20px;
+    color: #2c3e50;
+}
+
+#resultadoTabla li {
+    margin-bottom: 4px;
+}

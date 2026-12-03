@@ -49,3 +49,42 @@ function tablaMultiplicar(numero) {
 }
 
 //console.log(tablaMultiplicar(5));
+
+// ej 3 conectando la  funcion con la interfaz html
+
+// 1. Tu función lógica
+    function tablaMultiplicar(numero) {
+      if (typeof numero !== "number" || isNaN(numero)) {
+        return ["Error: Introduce un número válido"];
+      }
+
+      let mostrarTabla = [];
+      for (let i = 1; i <= 10; i++) {
+        mostrarTabla.push(`${numero} x ${i} = ${numero * i}`);
+      }
+      return mostrarTabla;
+    }
+
+    // 2. Captura de elementos del DOM
+    const inputNumero = document.getElementById("inputNumero");
+    const btnGenerar = document.getElementById("btnGenerar");
+    const listaResultado = document.getElementById("resultadoTabla");
+
+    // 3. Evento del botón
+    btnGenerar.addEventListener("click", function() {
+      const num = parseFloat(inputNumero.value);
+      const tabla = tablaMultiplicar(num);
+
+      // Limpiamos la lista anterior antes de generar la nueva
+      listaResultado.innerHTML = "";
+
+      // Recorremos el array devuelto y creamos un <li> por cada elemento
+      tabla.forEach(function(linea) {
+        const li = document.createElement("li");
+        li.textContent = linea;
+        listaResultado.appendChild(li);
+      });
+    });
+//ejercicio 3 para tabla de mas de 10 con truco,
+//porque si le pongo la condicion i<=numero y le paso el valor 11
+//  me da la tabla hasta 11x11 y no interesa, trucazo pasar un segundo parametro
